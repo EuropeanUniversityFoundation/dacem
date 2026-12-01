@@ -575,12 +575,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              content_editor: '0'
-              administrator: '0'
-              degree_admin: '0'
-              suject_admi: '0'
-              university_admin: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -620,6 +614,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: 'entity:node'
         options:

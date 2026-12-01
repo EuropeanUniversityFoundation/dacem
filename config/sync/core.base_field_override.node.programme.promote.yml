@@ -1,0 +1,22 @@
+uuid: 25bff193-1e98-4c5b-a0ef-1e2c54eb967e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.programme
+id: node.programme.promote
+field_name: promote
+entity_type: node
+bundle: programme
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

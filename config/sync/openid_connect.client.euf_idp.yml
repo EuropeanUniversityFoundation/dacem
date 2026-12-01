@@ -15,6 +15,11 @@ settings:
   scopes:
     - openid
     - email
+  verify_id_token: warn
+  issuer: ''
+  jwks_uri: ''
+  id_token_signing_algorithms:
+    - RS256
   prompt:
     - login
   provider_slug: ''

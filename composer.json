@@ -45,8 +45,8 @@
         "drupal/better_exposed_filters": "^7.0",
         "drupal/bootstrap5": "^4.0",
         "drupal/color_field": "^3.0",
-        "drupal/core-composer-scaffold": "~10.6.2",
-        "drupal/core-recommended": "~10.6.2",
+        "drupal/core-composer-scaffold": "~11.4.13",
+        "drupal/core-recommended": "~11.4.13",
         "drupal/devel": "^5.5",
         "drupal/devel_entity_updates": "^5.0",
         "drupal/extlink": "^2.0",
@@ -70,7 +70,6 @@
         "drupal/twig_vardumper": "^3.1",
         "drupal/upgrade_status": "^5.0",
         "drupal/user_redirect": "^2.0",
-        "drupal/views_alias_filter": "^1.0",
         "drupal/views_field_view": "^1.0@beta",
         "drush/drush": "^13.7",
         "euf/elm_vocabulary_field": "^1.1@alpha",
@@ -100,6 +99,7 @@
             "drupal/core-composer-scaffold": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
+            "symfony/runtime": true,
             "tbachert/spi": true
         },
         "sort-packages": true
@@ -142,6 +142,6 @@
 
     },
     "require-dev": {
-        "drupal/core-dev": "10.6.19"
+        "drupal/core-dev": "11.4.13"
     }
 }

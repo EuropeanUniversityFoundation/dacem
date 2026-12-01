@@ -1,0 +1,22 @@
+uuid: 48bb8d84-08c8-4aa0-a06a-6e8aa3844217
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.individual_educational_component
+id: node.individual_educational_component.promote
+field_name: promote
+entity_type: node
+bundle: individual_educational_component
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

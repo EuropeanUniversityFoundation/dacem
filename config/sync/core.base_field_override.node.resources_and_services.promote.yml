@@ -1,0 +1,22 @@
+uuid: c868bcf9-d9b6-4094-8cb9-6a69cf2e3b61
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.resources_and_services
+id: node.resources_and_services.promote
+field_name: promote
+entity_type: node
+bundle: resources_and_services
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean
