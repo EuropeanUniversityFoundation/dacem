@@ -1,0 +1,22 @@
+uuid: 4548a606-1bd5-48b1-81cd-43aa021c76e8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.organizational_unit
+id: node.organizational_unit.promote
+field_name: promote
+entity_type: node
+bundle: organizational_unit
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

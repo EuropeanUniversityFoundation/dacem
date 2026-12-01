@@ -1,5 +1,5 @@
-uuid: 62a40492-8cd7-459d-8d9d-5fb4c5e6c4f9
-langcode: es
+uuid: 2d1999f9-9eed-47e0-8eeb-d0bbcd4acdb9
+langcode: en
 status: false
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: d8wBEm7XvJ6H3S0IneDD9PfTBklPIH7GMpxElVemPf8
 id: node.search_result
-label: 'Destacar la entrada de los resultados de búsqueda'
+label: 'Search result highlighting input'
 description: ''
 targetEntityType: node
 cache: true

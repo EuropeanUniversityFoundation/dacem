@@ -102,6 +102,8 @@ module:
   queue_ui: 0
   rest: 0
   search: 0
+  search_help: 0
+  search_node: 0
   serialization: 0
   shortcut: 0
   subpathauto: 0
@@ -114,6 +116,7 @@ module:
   twig_tweak: 0
   twig_vardumper: 0
   update: 0
+  upgrade_status: 0
   user: 0
   user_redirect: 0
   views_field_view: 0

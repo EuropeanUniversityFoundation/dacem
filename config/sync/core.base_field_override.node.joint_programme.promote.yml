@@ -1,0 +1,22 @@
+uuid: 1f103cb2-2262-4de4-bb9c-b806ad91af07
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.joint_programme
+id: node.joint_programme.promote
+field_name: promote
+entity_type: node
+bundle: joint_programme
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean
