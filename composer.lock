@@ -1935,6 +1935,10 @@
                 {
                     "name": "smustgrave",
                     "homepage": "https://www.drupal.org/user/3252890"
+                },
+                {
+                    "name": "svicer",
+                    "homepage": "https://www.drupal.org/user/2819831"
                 }
             ],
             "description": "Replaces the Views default single- or multi-select boxes with more advanced options.",
@@ -2940,26 +2944,26 @@
         },
         {
             "name": "drupal/field_permissions",
-            "version": "1.6.0",
+            "version": "1.7.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/field_permissions.git",
-                "reference": "8.x-1.6"
+                "reference": "8.x-1.7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/field_permissions-8.x-1.6.zip",
-                "reference": "8.x-1.6",
-                "shasum": "7ae3733593b4ffaee5430a528d2ee8a4256abfe5"
+                "url": "https://ftp.drupal.org/files/projects/field_permissions-8.x-1.7.zip",
+                "reference": "8.x-1.7",
+                "shasum": "62dfcaa3741c769b672809e241b1e854538375b8"
             },
             "require": {
-                "drupal/core": "^9.5 || ^10 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.6",
-                    "datestamp": "1793215525",
+                    "version": "8.x-1.7",
+                    "datestamp": "1796265751",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3005,7 +3009,7 @@
                 "source": "https://git.drupalcode.org/project/field_permissions",
                 "issues": "https://www.drupal.org/project/issues/field_permissions"
             },
-            "published-time": "2026-10-28T16:02:44+00:00"
+            "published-time": "2026-12-03T02:42:11+00:00"
         },
         {
             "name": "drupal/flexible_permissions",
@@ -3338,27 +3342,33 @@
         },
         {
             "name": "drupal/geofield_map",
-            "version": "11.1.9",
+            "version": "11.1.10",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/geofield_map.git",
-                "reference": "11.1.9"
+                "reference": "11.1.10"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/geofield_map-11.1.9.zip",
-                "reference": "11.1.9",
-                "shasum": "635d35241f9cc389dc27480c2f50436eca5ef9db"
+                "url": "https://ftp.drupal.org/files/projects/geofield_map-11.1.10.zip",
+                "reference": "11.1.10",
+                "shasum": "0aa34e1878a09792e2219c9ceb440d11f6e96178"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11",
                 "drupal/geofield": "^1.31 || ^10.3"
             },
+            "require-dev": {
+                "drupal/key": "^1.0"
+            },
+            "suggest": {
+                "drupal/key": "Allows storing the Google Maps API key with the Key module."
+            },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "11.1.9",
-                    "datestamp": "1777543475",
+                    "version": "11.1.10",
+                    "datestamp": "1796235666",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3386,7 +3396,7 @@
                 "source": "https://git.drupalcode.org/project/geofield_map",
                 "issues": "https://www.drupal.org/project/issues/geofield_map"
             },
-            "published-time": "2026-04-30T10:01:50+00:00"
+            "published-time": "2026-12-01T16:12:03+00:00"
         },
         {
             "name": "drupal/group",
@@ -3760,17 +3770,17 @@
         },
         {
             "name": "drupal/openid_connect",
-            "version": "3.0.0-alpha10",
+            "version": "3.0.0-alpha11",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/openid_connect.git",
-                "reference": "3.0.0-alpha10"
+                "reference": "3.0.0-alpha11"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/openid_connect-3.0.0-alpha10.zip",
-                "reference": "3.0.0-alpha10",
-                "shasum": "8e74099b4a50da5fa1cbdbfd2b52884e22ab55d0"
+                "url": "https://ftp.drupal.org/files/projects/openid_connect-3.0.0-alpha11.zip",
+                "reference": "3.0.0-alpha11",
+                "shasum": "8d599491e16a3b99dbe9ab8aa962fa0871674709"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11",
@@ -3786,8 +3796,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.0-alpha10",
-                    "datestamp": "1795551502",
+                    "version": "3.0.0-alpha11",
+                    "datestamp": "1796235230",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Alpha releases are not covered by Drupal security advisories."
@@ -3838,7 +3848,7 @@
                 "source": "https://git.drupalcode.org/project/openid_connect",
                 "issues": "https://www.drupal.org/project/issues/openid_connect"
             },
-            "published-time": "2026-11-24T20:18:01+00:00"
+            "published-time": "2026-12-02T18:13:29+00:00"
         },
         {
             "name": "drupal/pathauto",
@@ -4251,17 +4261,17 @@
         },
         {
             "name": "drupal/upgrade_status",
-            "version": "5.0.0",
+            "version": "5.1.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/upgrade_status.git",
-                "reference": "5.0.0"
+                "reference": "5.1.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/upgrade_status-5.0.0.zip",
-                "reference": "5.0.0",
-                "shasum": "01bafd24c5bf6f1cf9bc928185c945f1e7c94b0c"
+                "url": "https://ftp.drupal.org/files/projects/upgrade_status-5.1.0.zip",
+                "reference": "5.1.0",
+                "shasum": "c14d73b46c9d9ecea420f2cb8398a6e7e3f2985e"
             },
             "require": {
                 "drupal/core": "^10.4 || ^11 || ^12",
@@ -4276,8 +4286,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "5.0.0",
-                    "datestamp": "1794828608",
+                    "version": "5.1.0",
+                    "datestamp": "1796198853",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4303,7 +4313,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/upgrade_status"
             },
-            "published-time": "2026-11-16T11:29:47+00:00"
+            "published-time": "2026-12-02T08:07:12+00:00"
         },
         {
             "name": "drupal/user_redirect",
@@ -4904,19 +4914,20 @@
         },
         {
             "name": "euf/ewp_ounits",
-            "version": "1.1.0-alpha",
+            "version": "1.1.0-alpha2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/EuropeanUniversityFoundation/ewp_ounits.git",
-                "reference": "4a4a27149ba0b97d2ab3103225dea3848d8b2f05"
+                "reference": "25c6ded5f2461e82b6f5a24e2ab32fa481413b6d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://packages.uni-foundation.eu/dist/euf/ewp_ounits/euf-ewp_ounits-4a4a27149ba0b97d2ab3103225dea3848d8b2f05-zip-6bc609.zip",
-                "reference": "4a4a27149ba0b97d2ab3103225dea3848d8b2f05",
-                "shasum": "e189dcc0c7ab13eb5f12a4fa78dec0ec4e259076"
+                "url": "https://packages.uni-foundation.eu/dist/euf/ewp_ounits/euf-ewp_ounits-25c6ded5f2461e82b6f5a24e2ab32fa481413b6d-zip-e36bd9.zip",
+                "reference": "25c6ded5f2461e82b6f5a24e2ab32fa481413b6d",
+                "shasum": "3216e8e32fa53b7d7fda3f674378efd13b83e5b9"
             },
             "require": {
+                "drupal/core": "^10.6 || ^11.3",
                 "drupal/entity_reference_validators": "^2.0",
                 "euf/ewp_contact": "^1.0",
                 "euf/ewp_core": "^1.0",
@@ -4944,7 +4955,7 @@
                 "issues": "https://github.com/EuropeanUniversityFoundation/ewp_ounits/issues",
                 "source": "https://github.com/EuropeanUniversityFoundation/ewp_ounits"
             },
-            "time": "2026-04-30T16:13:12+00:00"
+            "time": "2026-12-03T14:14:03+00:00"
         },
         {
             "name": "euf/ewp_phone_number",
@@ -5613,16 +5624,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.0",
+            "version": "7.17.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654"
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f61ba5ea0a55032a55ddbb72cab7d307c1043654",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
                 "shasum": ""
             },
             "require": {
@@ -5721,7 +5732,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.2"
             },
             "funding": [
                 {
@@ -5737,8 +5748,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:49:11+00:00",
-            "published-time": "2026-11-22T16:50:19+00:00"
+            "time": "2026-12-01T23:28:22+00:00",
+            "published-time": "2026-12-01T23:29:35+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -14254,21 +14265,21 @@
         },
         {
             "name": "phpspec/prophecy",
-            "version": "v1.26.1",
+            "version": "v1.27.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpspec/prophecy.git",
-                "reference": "09c2e5949d676286358a62af818f8407167a9dd6"
+                "reference": "d9204008a440fb5356ed9904cf59dda034b347c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpspec/prophecy/zipball/09c2e5949d676286358a62af818f8407167a9dd6",
-                "reference": "09c2e5949d676286358a62af818f8407167a9dd6",
+                "url": "https://api.github.com/repos/phpspec/prophecy/zipball/d9204008a440fb5356ed9904cf59dda034b347c1",
+                "reference": "d9204008a440fb5356ed9904cf59dda034b347c1",
                 "shasum": ""
             },
             "require": {
                 "doctrine/instantiator": "^1.2 || ^2.0",
-                "php": "8.2.* || 8.3.* || 8.4.* || 8.5.*",
+                "php": "8.2.* || 8.3.* || 8.4.* || 8.5.* || 8.6.*",
                 "phpdocumentor/reflection-docblock": "^5.2 || ^6.0",
                 "sebastian/comparator": "^3.0 || ^4.0 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
                 "sebastian/recursion-context": "^3.0 || ^4.0 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
@@ -14319,10 +14330,10 @@
             ],
             "support": {
                 "issues": "https://github.com/phpspec/prophecy/issues",
-                "source": "https://github.com/phpspec/prophecy/tree/v1.26.1"
+                "source": "https://github.com/phpspec/prophecy/tree/v1.27.0"
             },
-            "time": "2026-04-13T14:35:16+00:00",
-            "published-time": "2026-04-13T14:36:00+00:00"
+            "time": "2026-12-01T12:34:35+00:00",
+            "published-time": "2026-12-01T12:35:34+00:00"
         },
         {
             "name": "phpspec/prophecy-phpunit",
@@ -14431,16 +14442,16 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "2.5.1",
+            "version": "2.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e"
+                "reference": "516c0ce982f41343e4bb18dd6aa503a2d1fa72d0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/839c252522bb9d2be16ce89d99487d2a75eadc8e",
-                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/516c0ce982f41343e4bb18dd6aa503a2d1fa72d0",
+                "reference": "516c0ce982f41343e4bb18dd6aa503a2d1fa72d0",
                 "shasum": ""
             },
             "require": {
@@ -14472,23 +14483,23 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.5.1"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.0"
             },
-            "time": "2026-11-28T13:46:42+00:00",
-            "published-time": "2026-11-28T13:47:37+00:00"
+            "time": "2026-12-01T16:31:50+00:00",
+            "published-time": "2026-12-01T16:33:19+00:00"
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.6",
+            "version": "2.1.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099"
+                "reference": "23501e313a071323b92c8d101cb318af423d07d6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099",
-                "reference": "80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/23501e313a071323b92c8d101cb318af423d07d6",
+                "reference": "23501e313a071323b92c8d101cb318af423d07d6",
                 "shasum": ""
             },
             "require": {
@@ -14531,10 +14542,10 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.6"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.7"
             },
-            "time": "2026-12-01T08:02:02+00:00",
-            "published-time": "2026-12-01T08:03:38+00:00"
+            "time": "2026-12-03T11:58:11+00:00",
+            "published-time": "2026-12-03T11:59:49+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
